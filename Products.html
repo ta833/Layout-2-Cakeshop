@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cake Shop</title>
+  <!-- Bootstrap CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+    }
+     /* Top notification bar */
+    .top-bar {
+      background-color: #8b572a;
+      color: white;
+      text-align: center;
+      padding: 8px 20px;
+      font-size: 14px;
+      font-weight: bold;
+    }
+
+    /* Navbar */
+    .navbar {
+      background-color: #f5d997;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 12px 40px;
+    }
+
+    .navbar .logo {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      width: 200px;
+    }
+
+    .navbar .menu {
+      display: flex;
+      gap: 28px;
+      list-style: none;
+    }
+
+    .navbar .menu li {
+      font-weight: bold;
+    }
+
+    .navbar .menu a {
+      text-decoration: none;
+      color: black;
+      font-size: 16px;
+    }
+
+    .search-icons {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .search-box {
+      display: flex;
+      align-items: center;
+      border: 1px solid #ccc;
+      border-radius: 20px;
+      padding: 5px 10px;
+      background: white;
+    }
+
+    .search-box input {
+      border: none;
+      outline: none;
+      padding: 5px;
+    }
+
+    /* Hero */
+    .hero {
+      background: linear-gradient(90deg, #b46ad9, #f06ea0);
+      color: white;
+      padding: 40px 20px;
+    }
+    .hero h5 {
+      color: orange;
+    }
+    .hero img {
+      max-height: 250px;
+    }
+    /* Section headings */
+    .section-title {
+      font-weight: bold;
+      margin: 40px 0 20px;
+      text-align: center;
+    }
+    /* Cards */
+    .cake-card img {
+      border-radius: 10px;
+    }
+    /* Flavor buttons */
+    .flavor-btn {
+      margin: 5px;
+      background: #9e8b53;
+      color: white;
+      border: none;
+      padding: 8px 16px;
+      border-radius: 20px;
+    }
+    /* Footer */
+    footer {
+      background-color: #8B5730;
+      color: white;
+      padding: 40px 60px;
+    }
+
+    .footer-container {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 40px;
+    }
+
+    .footer-column h3 {
+      margin-bottom: 12px;
+    }
+
+    .footer-column ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    .footer-column ul li {
+      margin-bottom: 8px;
+    }
+
+    .footer-column ul li a {
+      color: white;
+      text-decoration: none;
+    }
+
+    .footer-bottom {
+      text-align: center;
+      margin-top: 20px;
+      padding-top: 10px;
+      border-top: 1px solid #ccc;
+    }
+
+    .social-icons {
+      margin-top: 10px;
+    }
+
+    .social-icons a {
+      margin: 0 10px;
+      color: white;
+      font-size: 20px;
+    }
+
+  </style>
+</head>
+<body>
+
+ <!-- Top Bar -->
+  <div class="top-bar">
+    Welcome To Our Shop. Kindly Note, Currently We Delivery To All Location!. Thank You For Your Love And Support.
+  </div>
+
+  <!-- Navbar -->
+  <div class="navbar">
+    <div class="logo">
+      <img src="logo-cake.jpg" alt="Logo" width="100">
+
+    </div>
+    <ul class="menu">
+      <li><a href="Products.html">PRODUCTS</a></li>
+      <li><a href="Aboutus.html">ABOUT US</a></li>
+      <li><a href="specialcakes.html">SPECIAL CAKES</a></li>
+      <li><a href="snacks.html">SNACKS</a></li>
+      <li><a href="contactus.html">CONTACT US</a></li>
+    </ul>
+    <div class="search-icons">
+      <div class="search-box">
+        <input type="text" placeholder="Search">
+        <i class="fa fa-search"></i>
+      </div>
+       <a class="nav-link" href="Loginn.html"><i class="fa fa-user"></i></a>
+      <a class="nav-link" href="index.html"> <i class="fa fa-shopping-cart"></i></a>
+    </div>
+  </div>
+
+  <!-- Hero Section -->
+  <div class="hero d-flex justify-content-between align-items-center container-fluid">
+    <div>
+      <h5>Include In Sweet Bliss</h5>
+      <h2>Celebrate The Season With Our Exclusive Flavour</h2>
+    </div>
+    <img src="flavurcake.jpg" alt="Cake" class="img-fluid">
+  </div>
+
+  <!-- Cakes Section -->
+  <h3 class="section-title">Satisfy Your Cake Carving In A Flash!</h3>
+  <div class="container">
+    <div class="row g-4">
+  <div class="col-md-3"><div class="card cake-card"><a href="productdetails.html"><img src="Pastries.jpg" class="card-img-top"><div class="card-body text-center">Pastries</div></div></div></a>
+      <div class="col-md-3"><div class="card cake-card"><a href="productdetails.html">\<img src="nutscake.jpg" class="card-img-top"><div class="card-body text-center">Nuts Cake</div></div></div></a>
+      <div class="col-md-3"><div class="card cake-card"><a href="productdetails.html"><img src="teacake.jpg" class="card-img-top"><div class="card-body text-center">Tea Cake</div></div></div></a>
+      <div class="col-md-3"><div class="card cake-card"><a href="productdetails.html"><img src="browniescake.jpg" class="card-img-top"><div class="card-body text-center">Brownies</div></div></div></a>
+      <div class="col-md-3"><div class="card cake-card"><a href="productdetails.html"><img src="Brownies1.jpg" class="card-img-top"><div class="card-body text-center">Brownies</div></div></div></a>
+      <div class="col-md-3"><div class="card cake-card"><a href="productdetails.html"><img src="chococake.jpg" class="card-img-top"><div class="card-body text-center">Choco Cake</div></div></div></a>
+    <div class="col-md-3"><div class="card cake-card"><a href="productdetails.html"><img src="cheescake.jpg" class="card-img-top"><div class="card-body text-center">Cheese Cake</div></div></div></a>
+     <div class="col-md-3"><div class="card cake-card"><a href="productdetails.html"><img src="whiteforestt.jpg" class="card-img-top"><div class="card-body text-center">White Forest</div></div></div></a>
+    </div>
+  </div>
+
+  <!-- Flavors Section -->
+  <div class="container text-center my-5">
+    <p>Buy Cakes Online With A World Of Flavors At Your Fingertips</p>
+    <div>
+      <button class="flavor-btn">Chocolate</button>
+      <button class="flavor-btn">Black Forest</button>
+      <button class="flavor-btn">Blueberry</button>
+      <button class="flavor-btn">Butterscotch</button>
+      <button class="flavor-btn">Red Velvet</button>
+      <button class="flavor-btn">White Forest</button>
+    </div>
+  </div>
+
+  <!-- Flavor Cakes -->
+  <div class="container mb-5">
+    <div class="row g-4">
+      <div class="col-md-3"><div class="card cake-card"><a href="productdetails.html"><img src="Whiteforest.jpg" class="card-img-top"></a><div class="card-body text-center">Butterscotch Cake</div></div></div>
+      <div class="col-md-3"><div class="card cake-card"><a href="productdetails.html"><img src="redvelvet.jpg" class="card-img-top"><div class="card-body text-center">Red Velvet</div></a></div></div>
+      <div class="col-md-3"><div class="card cake-card"><a href="productdetails.html"><img src="chocolatecake.jpg" class="card-img-top"><div class="card-body text-center">Chocolate Cake</div></a></div></div>
+      <div class="col-md-3"><div class="card cake-card"><a href="productdetails.html"><img src="redvel.jpg" class="card-img-top"><div class="card-body text-center">Red Velvet</div></a></div></div>
+    </div>
+  </div>
+
+  <!-- Why Choose Us -->
+  <h4 class="text-center">Why Choose Our Freshly Baked Cakes In Online?</h4>
+  <p class="text-center">Our Cakes Have Been Serving Our Guests With The Best Quality Treats, Traditionally Made And Presented With Care.</p>
+  <div class="container text-center my-5">
+    <div class="row">
+      <div class="col-md-4"><h6>100% Freshly Baked</h6><p>We Believe In Delivering The Best. Our Cakes Are Freshly Prepared Every Day From Our Personalized Home Oven</p></div>
+      <div class="col-md-4"><h6>Committed To Quality</h6><p>We Always Prioritize Quality From Our Ingredients To Our Kitchen Operations And Delivering Services.</p></div>
+      <div class="col-md-4"><h6>No Added Preservatives</h6><p>Our Cakes Are Freshly Prepared Based On Requirements And Contain Zero Preservatives or Sweeteners.</p></div>
+    </div>
+  </div>
+
+   <!-- Footer -->
+ <footer>
+    <div class="footer-container">
+      <div class="footer-column">
+        <img src="logo2.jpg" alt="Logo" width="200">
+    
+      </div>
+      <div class="footer-column">
+        <h3>ONLINE SHOPPING</h3>
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#">Products</a></li>
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Special Cakes</a></li>
+          <li><a href="#">Snacks</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-column">
+        <h3>USEFUL LINKS</h3>
+        <ul>
+          <li><a href="#">T&C</a></li>
+          <li><a href="#">Booking</a></li>
+          <li><a href="#">Cancellation</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Return / Refunds</a></li>
+          <li><a href="#">Payments</a></li>
+        </ul>
+      </div>
+      <div class="footer-column">
+        <h3>CONTACT US</h3>
+        <p><i class="fa fa-map-marker"></i> Manek Ratna, 3rd Floor, Block No. 304, Mumbai, 400064</p>
+        <p><i class="fa fa-phone"></i> +91 8879438031</p>
+        <p><i class="fa fa-envelope"></i> info@cakeshop.com</p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      © 2021-2025 www.CakeShop.com All Rights Reserved.
+      <div class="social-icons">
+        <a href="#"><i class="fab fa-facebook"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-whatsapp"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

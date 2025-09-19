@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product Details</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <style>
+    body {
+      background-color: #f6e2a5; /* Beige background */
+      font-family: Arial, sans-serif;
+    
+      margin: 0;
+      line-height: 1.6;
+    }
+    
+
+      /* Top notification bar */
+    .top-bar {
+      background-color: #8b572a;
+      color: white;
+      text-align: center;
+      padding: 8px 20px;
+      font-size: 14px;
+      font-weight: bold;
+    }
+
+    /* Navbar */
+    .navbar {
+      background-color: #f5d997;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 12px 40px;
+    }
+
+    .navbar .logo {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      width: 200px;
+    }
+
+    .navbar .menu {
+      display: flex;
+      gap: 28px;
+      list-style: none;
+    }
+
+    .navbar .menu li {
+      font-weight: bold;
+    }
+
+    .navbar .menu a {
+      text-decoration: none;
+      color: black;
+      font-size: 16px;
+    }
+    .search-icons {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .search-box {
+      display: flex;
+      align-items: center;
+      border: 1px solid #ccc;
+      border-radius: 20px;
+      padding: 5px 10px;
+      background: white;
+    }
+
+    .search-box input {
+      border: none;
+      outline: none;
+      padding: 5px;
+    }
+
+
+    .section-title {
+      text-align: center;
+      margin: 20px 0;
+      font-weight: bold;
+    }
+
+    .divider {
+      width: 120px;
+      height: 2px;
+      background: #7a6230;
+      margin: 10px auto;
+      position: relative;
+    }
+
+    .divider::after {
+      content: "◆";
+      position: absolute;
+      top: -10px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: #f6e2a5;
+      padding: 0 5px;
+      font-size: 14px;
+      color: #7a6230;
+    }
+
+    .product-price {
+      font-size: 20px;
+      font-weight: bold;
+      color: red;
+    }
+
+    .btn-custom {
+      background-color: #6b5d2a;
+      color: white;
+      border-radius: 6px;
+      padding: 8px 20px;
+      border: none;
+      font-weight: bold;
+    }
+
+    .btn-custom:hover {
+      background-color: #5a4d20;
+    }
+
+    .review-stars {
+      color: #ccc;
+      cursor: pointer;
+    }
+
+    .review-stars i:hover {
+      color: gold;
+    }
+
+    .related-items {
+      margin-top: 40px;
+    }
+    footer {
+      background-color: #8B5730;
+      color: white;
+      padding: 40px 60px;
+    }
+
+    .footer-container {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 40px;
+    }
+
+    .footer-column h3 {
+      margin-bottom: 12px;
+    }
+
+    .footer-column ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    .footer-column ul li {
+      margin-bottom: 8px;
+    }
+
+    .footer-column ul li a {
+      color: white;
+      text-decoration: none;
+    }
+
+    .footer-bottom {
+      text-align: center;
+      margin-top: 20px;
+      padding-top: 10px;
+      border-top: 1px solid #ccc;
+    }
+
+    .social-icons {
+      margin-top: 10px;
+    }
+
+    .social-icons a {
+      margin: 0 10px;
+      color: white;
+      font-size: 20px;
+    }
+
+  </style>
+</head>
+<body>
+   <!-- Top Bar -->
+  <div class="top-bar">
+    Welcome To Our Shop. Kindly Note, Currently We Delivery To All Location!. Thank You For Your Love And Support.
+  </div>
+
+  <!-- Navbar -->
+  <div class="navbar">
+    <div class="logo">
+      <img src="logo-cake.jpg" alt="Logo" width="100">
+
+    </div>
+    <ul class="menu">
+      <li><a href="Products.html">PRODUCTS</a></li>
+      <li><a href="Aboutus.html">ABOUT US</a></li>
+      <li><a href="specialcakes.html">SPECIAL CAKES</a></li>
+      <li><a href="snacks.html">SNACKS</a></li>
+      <li><a href="contactus.html">CONTACT US</a></li>
+    </ul>
+    <div class="search-icons">
+      <div class="search-box">
+        <input type="text" placeholder="Search">
+        <i class="fa fa-search"></i>
+      </div>
+      <a class="nav-link" href="Loginn.html"> <i class="fa fa-user"></i></a>
+      <a class="nav-link" href="index.html"> <i class="fa fa-shopping-cart"></i></a>
+    </div>
+  </div>
+
+  <div class="container py-5">
+    <!-- Title -->
+    <h3 class="section-title">Product Details</h3>
+    <div class="divider"></div>
+
+    <div class="row mt-4">
+      <!-- Left (Image) -->
+      <div class="col-md-6">
+        <img src="Whiteforest.jpg" alt="White Forest Cake" class="img-fluid rounded shadow">
+        <div class="mt-3">
+          <h6>Reviews</h6>
+          <div class="review-stars">
+            <i class="fa fa-star"></i>
+            <i class="fa fa-star"></i>
+            <i class="fa fa-star"></i>
+            <i class="fa fa-star"></i>
+            <i class="fa fa-star"></i>
+            <span> 0 Reviews / Write A Review</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right (Details) -->
+      <div class="col-md-6">
+        <h4><b>White Forest Cake</b></h4>
+        <p><i class="fa fa-location-dot"></i> Same Day Delivery</p>
+        <p><span class="badge bg-warning text-dark">Min Preparation Time : 6 Hours</span></p>
+        <p class="product-price">Rs.800</p>
+
+        <!-- Weight Dropdown -->
+        <div class="mb-3">
+          <label class="form-label">Weight</label>
+          <select class="form-select">
+            <option>1kg (Round)</option>
+            <option>2kg (Round)</option>
+            <option>1kg (Square)</option>
+          </select>
+        </div>
+
+        <!-- Message Box -->
+        <div class="mb-3">
+          <label class="form-label">Message On The Cake</label>
+          <textarea class="form-control" rows="2" placeholder="Message"></textarea>
+        </div>
+
+        <!-- Buttons -->
+        <button class="btn btn-custom me-2">Add Cart</button>
+       <a href="Payment-buynow.html"><button class="btn btn-custom">Buy Now</button></a> 
+      </div>
+    </div>
+
+    <!-- Related Items -->
+    <div class="related-items">
+      <h5>Related Items</h5>
+      <div class="row g-3 mt-2">
+        <div class="col-md-3">
+          <div class="card">
+            <img src="Happy birthday.jpg" class="card-img-top" alt="Cake">
+            <div class="card-body text-center">
+              <h6 class="card-title">Chocolate Cake</h6>
+              <p class="text-danger">Rs.700</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-3">
+          <div class="card">
+            <img src="Happy anniversary.jpg" class="card-img-top" alt="Cake">
+            <div class="card-body text-center">
+              <h6 class="card-title">Black Forest</h6>
+              <p class="text-danger">Rs.650</p>
+            </div>
+          </div>
+        </div>
+        <!-- Add more related products as needed -->
+      </div>
+    </div>
+  </div>
+  <!-- Footer -->
+ <footer>
+    <div class="footer-container">
+      <div class="footer-column">
+        <img src="logo2.jpg" alt="Logo" width="200">
+    
+      </div>
+      <div class="footer-column">
+        <h3>ONLINE SHOPPING</h3>
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#">Products</a></li>
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Special Cakes</a></li>
+          <li><a href="#">Snacks</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-column">
+        <h3>USEFUL LINKS</h3>
+        <ul>
+          <li><a href="#">T&C</a></li>
+          <li><a href="#">Booking</a></li>
+          <li><a href="#">Cancellation</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Return / Refunds</a></li>
+          <li><a href="#">Payments</a></li>
+        </ul>
+      </div>
+      <div class="footer-column">
+        <h3>CONTACT US</h3>
+        <p><i class="fa fa-map-marker"></i> Manek Ratna, 3rd Floor, Block No. 304, Mumbai, 400064</p>
+        <p><i class="fa fa-phone"></i> +91 8879438031</p>
+        <p><i class="fa fa-envelope"></i> info@cakeshop.com</p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      © 2021-2025 www.CakeShop.com All Rights Reserved.
+      <div class="social-icons">
+        <a href="#"><i class="fab fa-facebook"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-whatsapp"></i></a>
+      </div>
+    </div>
+  </footer>
+
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

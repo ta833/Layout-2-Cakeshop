@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cake Shop Login</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #f3dea2; /* same yellow background */
+    }
+
+     /* Top notification bar */
+    .top-bar {
+      background-color: #8b572a;
+      color: white;
+      text-align: center;
+      padding: 8px 20px;
+      font-size: 14px;
+      font-weight: bold;
+    }
+
+    /* Navbar */
+    .navbar {
+      background-color: #f5d997;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 12px 40px;
+    }
+
+    .navbar .logo {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      width: 200px;
+    }
+
+    .navbar .menu {
+      display: flex;
+      gap: 28px;
+      list-style: none;
+    }
+
+    .navbar .menu li {
+      font-weight: bold;
+    }
+
+    .navbar .menu a {
+      text-decoration: none;
+      color: black;
+      font-size: 16px;
+    }
+
+    .search-icons {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .search-box {
+      display: flex;
+      align-items: center;
+      border: 1px solid #ccc;
+      border-radius: 20px;
+      padding: 5px 10px;
+      background: white;
+    }
+
+    .search-box input {
+      border: none;
+      outline: none;
+      padding: 5px;
+    }
+
+    .container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      height: 100vh;
+      padding: 40px 60px;
+      box-sizing: border-box;
+    }
+
+    /* Left side images */
+    .images {
+      width: 50%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 20px;
+    }
+
+    .images img {
+      display: block;
+      max-width: 400px; /* control size */
+      height: auto;
+    }
+
+    .row {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+    }
+    .row img {
+      max-width: 200px;
+      height: auto;
+    }
+
+    /* Right side login box */
+    .login-box {
+      width: 40%;
+      padding: 20px 40px;
+    }
+
+    .login-box h1 {
+      text-align: center;
+      font-size: 36px;
+      font-weight: bold;
+      margin-bottom: 10px;
+    }
+
+    .signup-text {
+      text-align: center;
+      margin-bottom: 30px;
+      font-size: 16px;
+    }
+    .signup-text a {
+      color: blue;
+      text-decoration: underline;
+    }
+
+    label {
+      display: block;
+      margin: 15px 0 5px;
+      font-size: 16px;
+    }
+
+    input[type="email"],
+    input[type="password"] {
+      width: 100%;
+      border: none;
+      border-bottom: 1px solid #000;
+      padding: 8px;
+      font-size: 16px;
+      background: transparent;
+      outline: none;
+    }
+
+    .forgot {
+      text-align: right;
+      margin: 5px 0 20px;
+    }
+    .forgot a {
+      font-size: 14px;
+      color: black;
+    }
+
+    .btn {
+      display: block;
+      width: 150px;
+      background: #7a732c;
+      color: white;
+      padding: 12px;
+      font-size: 18px;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      text-align: center;
+      margin: 0 auto;
+    }
+    .btn:hover {
+      background: #5c5520;
+    }
+
+    .divider {
+      display: flex;
+      align-items: center;
+      margin: 25px 0;
+    }
+    .divider hr {
+      flex: 1;
+      border: none;
+      border-top: 1px solid #000;
+    }
+    .divider span {
+      margin: 0 10px;
+      color: black;
+      font-size: 14px;
+    }
+
+    .social-login {
+      text-align: center;
+    }
+    .social-login img {
+      width: 40px;
+      margin: 0 10px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+    <!-- Top Bar -->
+  <div class="top-bar">
+    Welcome To Our Shop. Kindly Note, Currently We Delivery To All Location!. Thank You For Your Love And Support.
+  </div>
+
+  <!-- Navbar -->
+  <div class="navbar">
+    <div class="logo">
+      <img src="logo-cake.jpg" alt="Logo" width="100">
+
+    </div>
+    <ul class="menu">
+      <li><a href="Products.html">PRODUCTS</a></li>
+      <li><a href="Aboutus.html">ABOUT US</a></li>
+      <li><a href="specialcakes.html">SPECIAL CAKES</a></li>
+      <li><a href="snacks.html">SNACKS</a></li>
+      <li><a href="contactus.html">CONTACT US</a></li>
+    </ul>
+    <div class="search-icons">
+      <div class="search-box">
+        <input type="text" placeholder="Search">
+        <i class="fa fa-search"></i>
+      </div>
+       <a class="nav-link" href="Loginn.html"><i class="fa fa-user"></i></a>
+      <a class="nav-link" href="index.html"> <i class="fa fa-shopping-cart"></i></a>
+    </div>
+  </div>
+
+  <div class="container">
+    <!-- Left side with cake images -->
+    <div class="images">
+      <img src="cakewith-flowers.jpg" alt="Cake 1">
+      <div class="row">
+        <img src="cupcakes.jpg" alt="Cake 2">
+        <img src="redvelvet.jpg" alt="Cupcakes">
+      </div>
+    </div>
+
+    <!-- Right side login form -->
+    <div class="login-box">
+      <h1>Login</h1>
+      <p class="signup-text">New To This Site? <a href="signnup.html">Sign Up</a></p>
+
+      <form>
+        <label>Email</label>
+        <input type="email" required>
+
+        <label>Password</label>
+        <input type="password" required>
+
+        <div class="forgot"><a href="#">forgot password?</a></div>
+
+        <a href="specialcakes.html"><button type="submit" class="btn">Login</button></a>
+
+        <div class="divider">
+          <hr> <span>or login with</span> <hr>
+        </div>
+
+        <div class="social-login">
+          <img src="https://cdn-icons-png.flaticon.com/512/281/281764.png" alt="Google">
+          <img src="https://cdn-icons-png.flaticon.com/512/733/733547.png" alt="Facebook">
+        </div>
+      </form>
+    </div>
+  </div>
+</body>
+</html>
